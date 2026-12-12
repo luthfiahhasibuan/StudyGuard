@@ -1,0 +1,15 @@
+kode,nama,sks,semester,prasyarat
+IF101,Algoritma dan Pemrograman,4,1,
+IF102,Matematika Diskrit,3,1,
+IF103,Kalkulus,3,1,
+IF104,Pengantar Ilmu Komputer,3,1,
+IF201,Struktur Data,4,2,IF101
+IF202,Aljabar Linear,3,2,IF103
+IF203,Statistika dan Probabilitas,3,2,IF103
+IF204,Organisasi Komputer,3,2,IF104
+IF301,Basis Data,3,3,IF201
+IF302,Analisis Algoritma,3,3,IF201;IF102
+IF303,Sistem Operasi,3,3,IF204
+IF401,Kecerdasan Buatan,3,4,IF302
+IF402,Rekayasa Perangkat Lunak,3,4,IF301
+IF501,Machine Learning,3,5,IF401;IF202;IF203
