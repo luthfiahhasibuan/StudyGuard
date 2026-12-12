@@ -1,0 +1,95 @@
+/* Background utama */
+.stApp {
+    background-color: #F5F6F2;
+}
+
+/* Area konten */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1400px;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #253C6D;
+}
+
+[data-testid="stSidebar"] * {
+    color: white;
+}
+
+/* Heading */
+h1, h2, h3 {
+    color: #253C6D !important;
+    font-weight: 700 !important;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background-color: white;
+    border: 1px solid #E5E7EB;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #667085 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #253C6D !important;
+    font-weight: 700;
+}
+
+/* Tombol */
+.stButton > button,
+.stDownloadButton > button {
+    background-color: #606C38;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 8px 20px;
+    font-weight: 600;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background-color: #45512A;
+    color: white;
+    border: none;
+}
+
+/* Input */
+.stSelectbox, .stMultiSelect, .stNumberInput {
+    border-radius: 10px;
+}
+
+/* Container */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: white;
+    border-radius: 14px;
+    border-color: #E5E7EB;
+}
+
+/* Divider */
+hr {
+    border-color: #E5E7EB;
+}
+
+/* Dataframe */
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Caption */
+.stCaption {
+    color: #667085;
+}
+
+/* Progress bar */
+.stProgress > div > div > div > div {
+    background-color: #606C38;
+}
